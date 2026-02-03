@@ -1,0 +1,291 @@
+{
+  "emergency": {
+    "banner": "If you or someone you know is in immediate danger, call 911 or go to the nearest emergency room.",
+    "call911": "In an emergency, call 911 immediately. Emergency services are available 24 hours a day, 7 days a week.",
+    "appelle": "Suicide and distress prevention line: 1-866-APPELLE (1-866-277-3553). A trained crisis worker is available at all times to listen and help.",
+    "suicide": "Suicide prevention line: call 988. This confidential service is available 24/7 across Quebec and Canada."
+  },
+  "nav": {
+    "home": "Home",
+    "pajsm": "PAJ-SM+",
+    "crisis": "Crisis Lines",
+    "services": "Health Services",
+    "cavac": "CAVAC",
+    "legalAid": "Legal Aid",
+    "community": "Community Organizations",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "siteTitle": "Mental Health Support"
+  },
+  "footer": {
+    "emergencyTitle": "Emergency Numbers",
+    "emergency": "In an emergency, call 911. For immediate mental health support, call 1-866-APPELLE (1-866-277-3553) or 988 for suicide prevention.",
+    "disclaimer": "This website is an informational resource and does not replace professional medical or legal advice. The information provided is intended to help individuals find appropriate services in Quebec. If in doubt, consult a health professional or legal advisor.",
+    "copyright": "Mental Health Support Quebec. All rights reserved. This site is not affiliated with any government agency."
+  },
+  "home": {
+    "heroTitle": "You Are Not Alone",
+    "sectionTitle": "Available Resources and Services",
+    "heroSubtitle": "Free and confidential resources are available to support you on your mental health journey in Quebec. Whether you need help for yourself or a loved one, we are here to guide you to the right services.",
+    "cards": {
+      "pajsm": {
+        "title": "PAJ-SM+",
+        "description": "The Justice–Mental Health Accompaniment Program offers a therapeutic alternative for individuals with mental health disorders who are involved in the justice system. Learn about the program stages, eligibility criteria, and how to access it."
+      },
+      "crisis": {
+        "title": "Crisis Lines",
+        "description": "Quickly access emergency numbers and crisis helplines available 24/7 in Quebec. Whether for yourself or a loved one, trained crisis workers are ready to help at any time."
+      },
+      "services": {
+        "title": "Mental Health Services",
+        "description": "Explore the mental health services offered through Quebec's public health network, including front-line services, specialized services, and mental health access points at CISSS and CIUSSS facilities."
+      },
+      "cavac": {
+        "title": "CAVAC",
+        "description": "The Crime Victims Assistance Centres offer free and confidential services to victims of crime, their loved ones, and witnesses. Learn about the support and compensation available to you."
+      },
+      "legalAid": {
+        "title": "Legal Aid",
+        "description": "Learn about legal aid services related to mental health in Quebec, including rights regarding involuntary confinement (P-38), the Tribunal administratif du Québec, and protective supervision."
+      },
+      "community": {
+        "title": "Community Organizations",
+        "description": "Discover community organizations that provide support, mutual aid, and accompaniment to people living with mental health disorders and their loved ones in Quebec."
+      },
+      "faq": {
+        "title": "Frequently Asked Questions",
+        "description": "Find answers to your most common questions about mental health rights, available services, legal processes, and support resources in Quebec."
+      }
+    }
+  },
+  "pajsm": {
+    "title": "Justice–Mental Health Accompaniment Program (PAJ-SM+)",
+    "description": "PAJ-SM+ is a therapeutic justice program that offers an alternative to the traditional judicial process for people living with a mental health disorder who appear before the courts. This innovative program promotes rehabilitation and recovery rather than criminalization.",
+    "whatIs": {
+      "title": "What is PAJ-SM+?",
+      "content": "The Justice–Mental Health Accompaniment Program (PAJ-SM+) is a therapeutic justice approach established in several courthouses across Quebec. It allows individuals charged with a criminal offence who are living with a mental health disorder to receive adapted clinical and legal support. The program is based on collaboration between justice system stakeholders and health and social services professionals, in order to better meet the specific needs of these individuals and reduce the risk of reoffending."
+    },
+    "whoFor": {
+      "title": "Who is the program for?",
+      "content": "PAJ-SM+ is intended for individuals charged with a criminal offence who are living with a diagnosed or suspected mental health disorder. Participants must be willing to voluntarily commit to a clinical intervention plan. The program serves both people already receiving mental health treatment and those who have not yet received a formal diagnosis but show signs of mental health disorders."
+    },
+    "stages": {
+      "1": {
+        "title": "Referral",
+        "description": "The accused person is referred to the program by a defence lawyer, a Crown prosecutor, a judge, or a community worker. The referral may also come from the individual themselves or their loved ones. A referral form is completed and submitted to the PAJ-SM+ team."
+      },
+      "2": {
+        "title": "Prosecutor Assessment",
+        "description": "The Crown prosecutor evaluates the referral to determine whether the case is legally eligible. The nature of the offence, the person's criminal record, and the public interest are all taken into account. The prosecutor may accept or reject the referral at this stage."
+      },
+      "3": {
+        "title": "Clinical Eligibility",
+        "description": "A clinical worker from the health and social services network conducts an assessment to determine whether the person has a mental health disorder and whether they could benefit from the program. This assessment considers the person's mental health status, motivation for change, and service needs."
+      },
+      "4": {
+        "title": "Intervention Plan",
+        "description": "An individualized intervention plan is developed in collaboration with the participant, the clinical worker, and the PAJ-SM+ team. This plan outlines therapeutic goals, required services (psychiatric follow-up, psychotherapy, housing, etc.), and the conditions to be met during the program."
+      },
+      "5": {
+        "title": "Hearings",
+        "description": "Regular hearings are held before the court to monitor the person's progress in the program. The judge, prosecutor, defence lawyer, and clinical worker all participate in these hearings. The individual has the opportunity to report on their progress and challenges. The hearings are conducted in a spirit of collaboration and encouragement."
+      },
+      "6": {
+        "title": "Outcome",
+        "description": "At the end of the program, several outcomes are possible depending on the person's progress and the nature of the offence. The prosecutor may withdraw the charges, propose a discharge, recommend an adapted sentence, or in some cases, the regular judicial process may resume. Successful completion of the program is a factor that is favourably considered by the court."
+      }
+    },
+    "eligibility": {
+      "title": "Eligibility Criteria",
+      "content": "To be eligible for PAJ-SM+, the person must be charged with a criminal offence within the jurisdiction of a court where the program is offered. They must have a diagnosed or suspected mental health disorder and agree to participate voluntarily. The person must also consent to the sharing of information between program stakeholders.",
+      "types": "Mental health disorders that may qualify for the program include, but are not limited to: psychotic disorders (schizophrenia, schizoaffective disorder), mood disorders (major depression, bipolar disorder), severe anxiety disorders, personality disorders, and co-occurring mental health and substance use disorders."
+    },
+    "exclusions": {
+      "title": "Exclusions",
+      "content": "Certain offences may exclude a person from the program, including sexual offences, serious offences against the person (such as attempted murder), and offences related to organized crime. Each case is evaluated individually by the prosecutor. Additionally, a person who refuses to participate voluntarily or who does not acknowledge their responsibility in the alleged offence will not be admitted to the program."
+    },
+    "access": {
+      "title": "How to access PAJ-SM+?",
+      "content": "To access the program, you can speak with your lawyer who can submit a referral request. You can also ask a health or social services worker to refer you. The program is currently offered in several courthouses in Quebec, including Montreal, Quebec City, and other judicial districts. Contact the courthouse in your area to find out if the program is available."
+    }
+  },
+  "crisis": {
+    "title": "Crisis and Support Lines",
+    "description": "If you are experiencing a crisis or need to talk to someone, the following resources are available to help. All of these services are confidential and most are available 24 hours a day, 7 days a week. Do not hesitate to call: asking for help is a sign of courage.",
+    "contacts": {
+      "911": {
+        "name": "911",
+        "description": "If there is an immediate danger to your life or someone else's, call 911. Emergency services can dispatch an ambulance, police, or firefighters depending on the situation. If someone is in a psychotic crisis or poses a danger to themselves or others, 911 is the first number to call.",
+        "phone": "911"
+      },
+      "infoSocial": {
+        "name": "Info-Social",
+        "description": "By calling 811 and selecting the Info-Social option, you are connected with a social worker or psychosocial counsellor from the health network. This service is available 24/7 throughout Quebec. The counsellor can assess your situation, provide immediate support, and direct you to appropriate resources in your area.",
+        "phone": "811"
+      },
+      "appelle": {
+        "name": "1-866-APPELLE",
+        "description": "The 1-866-APPELLE line (1-866-277-3553) is Quebec's suicide prevention and crisis service. Trained crisis workers are available 24/7 for anyone in distress, experiencing suicidal thoughts, or worried about a loved one. The service is free, confidential, and offered in both French and English.",
+        "phone": "1-866-277-3553"
+      },
+      "suicide": {
+        "name": "988",
+        "description": "988 is the Suicide Prevention and Emotional Crisis Support Line. By calling or texting 988, you are connected with a trained worker who can help. This Canada-wide service is available 24/7, in French and English. It is intended for anyone experiencing a suicidal crisis or emotional distress.",
+        "phone": "988"
+      },
+      "telAide": {
+        "name": "Tel-Aide",
+        "description": "Tel-Aide is a free and confidential telephone listening service offered in the greater Montreal area. Trained volunteers are available to listen without judgment to anyone experiencing loneliness, anxiety, distress, or who simply needs someone to talk to. The service is available 24 hours a day.",
+        "phone": "514-935-1101"
+      },
+      "telJeunes": {
+        "name": "Tel-Jeunes",
+        "description": "Tel-Jeunes is a free and confidential professional help service for young people aged 5 to 20. Qualified counsellors are available 24/7 by phone, text, or online chat. The service is offered for any difficult situation: anxiety, relationships, bullying, mental health, sexuality, and more.",
+        "phone": "1-800-263-2266"
+      }
+    }
+  },
+  "services": {
+    "title": "Mental Health Services in Quebec",
+    "description": "Quebec's public health and social services network offers a range of mental health services, from front-line to specialized care. These services are accessible to anyone holding a valid Quebec health insurance card. Here is an overview of the main services available.",
+    "cisss": {
+      "title": "CISSS and CIUSSS",
+      "content": "The Centres intégrés de santé et de services sociaux (CISSS) and the Centres intégrés universitaires de santé et de services sociaux (CIUSSS) are the main providers of mental health services in Quebec's public network. Each administrative region of Quebec is served by a CISSS or CIUSSS. These institutions coordinate all health and social services in their territory, including front-line and specialized mental health services."
+    },
+    "firstLine": {
+      "title": "Front-Line Services",
+      "content": "Front-line mental health services include assessment, psychosocial follow-up, psychotherapy, and support offered by the CLSCs (Centres locaux de services communautaires) in your area. You can consult your family doctor or go directly to your local CLSC to access these services. Front-line workers can also refer you to more specialized services if needed."
+    },
+    "specialized": {
+      "title": "Specialized Services",
+      "content": "Specialized mental health services are provided by hospital psychiatric outpatient clinics, Assertive Community Treatment (ACT) teams, and Flexible Assertive Community Treatment (FACT) teams. These services are designed for people living with severe or complex mental health disorders who require regular psychiatric follow-up, specialized medication, or intensive support in their living environment."
+    },
+    "access": {
+      "title": "Mental Health Access Point",
+      "content": "Each CISSS and CIUSSS has a mental health access point (known as GASM – guichet d'accès en santé mentale) that serves as the gateway to mental health services in the area. To access it, you can obtain a referral from your family doctor, a CLSC worker, or a health professional. The access point evaluates your request and directs you to the appropriate level of service based on your needs. Wait times vary by region and the nature of the needs."
+    }
+  },
+  "cavac": {
+    "title": "CAVAC – Crime Victims Assistance Centre",
+    "description": "The Crime Victims Assistance Centres (CAVAC) provide free and confidential front-line services to anyone who has been a victim of a criminal act, their loved ones, and witnesses, whether or not the crime has been reported to police. CAVACs are present in all regions of Quebec.",
+    "whatIs": {
+      "title": "What is CAVAC?",
+      "content": "CAVAC is a non-profit community organization that provides front-line services to victims of criminal acts. Established under the Crime Victims Compensation Act, CAVACs are present in every judicial district across Quebec. CAVAC workers are professionals trained in psychosocial intervention and victimology who support you through your process and provide assistance tailored to your situation."
+    },
+    "whoFor": {
+      "title": "Who can use CAVAC services?",
+      "content": "CAVAC services are available to anyone who has been a victim of a criminal act (assault, theft, domestic violence, fraud, threats, etc.), their loved ones, and witnesses of a crime. It is not necessary to have filed a police report to receive help. Services are provided free of charge, regardless of age, gender, sexual orientation, origin, or status."
+    },
+    "servicesOffered": {
+      "title": "Services Offered",
+      "content": "CAVAC offers a range of services including: reception and active listening, information about victims' rights and the judicial process, accompaniment through police and legal procedures, psychosocial support and post-traumatic intervention, referral to specialized resources, and technical assistance for compensation claims to IVAC. Services are available in person, by phone, and in some cases by videoconference."
+    },
+    "ivac": {
+      "title": "IVAC – Crime Victims Compensation",
+      "content": "The Indemnisation des victimes d'actes criminels (IVAC) is a government program that provides financial compensation to victims of crimes committed in Quebec. IVAC can cover healthcare costs not covered by RAMQ, lost income, rehabilitation costs, and other expenses related to the consequences of the crime. CAVAC can help you complete your compensation application and support you throughout the process."
+    },
+    "contact": {
+      "title": "Contact CAVAC",
+      "content": "To reach the CAVAC in your area, call the provincial line at 1-866-532-2822. You can also go directly to the CAVAC office in your judicial district, usually located at the courthouse. Services are available Monday to Friday, and some offices offer extended hours. No appointment is necessary for an initial contact."
+    }
+  },
+  "legalAid": {
+    "title": "Legal Aid and Mental Health Rights",
+    "description": "In Quebec, people living with a mental health disorder have fundamental rights protected by law. Several legal resources are available to help you understand and exercise these rights, whether regarding involuntary confinement, consent to treatment, or protective supervision.",
+    "aideJuridique": {
+      "title": "Legal Services Commission (Legal Aid)",
+      "content": "Legal aid is a public service that allows low-income individuals to obtain a lawyer's services free of charge or at reduced cost. In mental health matters, legal aid covers representation before the Tribunal administratif du Québec, applications for confinement in an institution and authorization of treatment, as well as requests related to protective supervision. To check your eligibility, contact the legal aid office in your area or call 1-800-842-2213."
+    },
+    "eligibility": {
+      "title": "Legal Aid Eligibility",
+      "content": "Eligibility for legal aid is determined based on your income and family situation. People receiving social assistance or social solidarity benefits are generally automatically eligible. For others, an income scale is applied. In mental health matters, certain services are covered regardless of income, including representation during an application for confinement in an institution under the P-38 Act."
+    },
+    "p38": {
+      "title": "P-38 Act – Involuntary Confinement",
+      "content": "The Act respecting the protection of persons whose mental state presents a danger to themselves or to others (commonly known as the \"P-38 Act\") governs situations where a person may be confined in a health facility against their will. The act provides for three types of confinement: preventive confinement (up to 72 hours, without court authorization), provisional confinement (authorized by the court to allow a psychiatric assessment), and confinement in an institution (ordered by the court following two psychiatric examinations concluding that the person poses a danger). The confined person has the right to be informed of their rights, to communicate with loved ones, and to consult a lawyer."
+    },
+    "taq": {
+      "title": "Tribunal administratif du Québec (TAQ)",
+      "content": "The Tribunal administratif du Québec (TAQ) has jurisdiction to hear challenges to mental health decisions, including decisions by the Quebec Review Board concerning individuals found not criminally responsible on account of mental disorder or unfit to stand trial. The TAQ can review imposed conditions and make decisions regarding the person's release. You have the right to be represented by a lawyer before the TAQ."
+    },
+    "familyRights": {
+      "title": "Rights of Families and Loved Ones",
+      "content": "The loved ones of a person living with a mental health disorder also have rights and recourses. A loved one can request a psychiatric assessment under the P-38 Act if they believe the person poses a danger to themselves or others. Loved ones can also participate in the care process with the person's consent, request information about available resources, and reach out to rights advocacy organizations for support in their efforts."
+    },
+    "guardianship": {
+      "title": "Protective Supervision",
+      "content": "When an adult is incapable of caring for themselves or managing their property due to a mental health disorder, protective supervision may be established. The three types of protective supervision provided by law are: the adviser to a person of full age (for partial or temporary incapacity), tutorship to a person of full age (for partial or total incapacity), and curatorship to a person of full age (for total and permanent incapacity). Establishing protective supervision requires a medical and psychosocial assessment and must be authorized by the court."
+    }
+  },
+  "community": {
+    "title": "Community Mental Health Organizations",
+    "description": "Numerous community organizations in Quebec provide support, mutual aid, and accompaniment to people living with mental health disorders and their loved ones. These organizations complement public network services and are often accessible without a waiting list. Here are some of the main provincial organizations.",
+    "organizations": {
+      "acsm": {
+        "name": "CMHA – Canadian Mental Health Association",
+        "description": "The Canadian Mental Health Association (CMHA) is an organization with branches across several regions of Quebec that provides support, information, and awareness services related to mental health. Quebec branches of the CMHA offer mutual aid groups, recovery workshops, community housing, and supported employment programs for people living with mental health disorders.",
+        "website": "https://acsm.ca"
+      },
+      "ffapamm": {
+        "name": "FFAPAMM – Federation of Families and Friends of Persons with Mental Illness",
+        "description": "The Fédération des familles et amis de la personne atteinte de maladie mentale (FFAPAMM) brings together associations across Quebec that provide support to the loved ones of people living with mental health disorders. Services include mutual aid groups for families, information about mental health disorders, individual support, and training workshops on communication and daily management.",
+        "website": "https://www.ffapamm.com"
+      },
+      "alpabem": {
+        "name": "ALPABEM – Laval Association of Parents and Friends for Mental Well-Being",
+        "description": "ALPABEM is a community organization that provides support services to the loved ones of people living with mental health disorders in the Laval and surrounding areas. The organization offers mutual aid groups, telephone listening services, individual meetings, and training to help families better understand mental illness and take care of themselves while supporting their loved one.",
+        "website": "https://alpabem.qc.ca"
+      },
+      "peerSupport": {
+        "name": "Peer Support Workers and Mutual Aid Groups",
+        "description": "Peer support workers are people who have themselves lived with a mental health disorder and have received specialized training to support others in their recovery. Several community organizations in Quebec offer peer support services and mutual aid groups where participants share their experiences in a safe and caring environment. Contact your local CISSS or CIUSSS or the CMHA in your region for more information."
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Find answers to the most commonly asked questions about mental health services, legal rights, and available resources in Quebec. If you cannot find the answer to your question, do not hesitate to reach out to the resources listed on this site.",
+    "questions": {
+      "crisis": {
+        "q": "My loved one is in crisis. What should I do?",
+        "a": "If your loved one poses an immediate danger to themselves or others, call 911. If the situation is not an immediate emergency but you are concerned, call Info-Social at 811 to speak with a psychosocial counsellor who will assess the situation and guide you. You can also call the 1-866-APPELLE line (1-866-277-3553) for crisis support. If you believe a psychiatric assessment is necessary, you can accompany your loved one to a hospital emergency room or, as a last resort, request a court order for provisional confinement under the P-38 Act."
+      },
+      "p38": {
+        "q": "What is the P-38 Act?",
+        "a": "The P-38 Act, officially the Act respecting the protection of persons whose mental state presents a danger to themselves or to others, allows a person to be confined in a health facility against their will when they pose a danger due to their mental state. It provides for three types of confinement: preventive confinement (without a court order, maximum 72 hours), provisional confinement (ordered by the court to allow a psychiatric assessment), and confinement in an institution (ordered by the court after two psychiatric examinations concluding that the person poses a danger). The confined person retains their fundamental rights, including the right to a lawyer, the right to communicate with loved ones, and the right to challenge the confinement before the court."
+      },
+      "forceTraitement": {
+        "q": "Can I force someone to get treatment?",
+        "a": "In Quebec, free and informed consent is a fundamental principle in healthcare. A competent adult has the right to refuse any treatment, even if the refusal may seem unreasonable. However, if a court determines that a person is incapable of consenting to care and that the care is necessary, it may authorize treatment despite the patient's refusal. This judicial authorization of treatment is distinct from confinement in an institution: a person may be confined without being forcibly treated, and vice versa. To obtain an authorization of treatment, the health facility must file an application with the court."
+      },
+      "pajsm": {
+        "q": "How do I access PAJ-SM+?",
+        "a": "To access the Justice–Mental Health Accompaniment Program (PAJ-SM+), the usual process is to ask your lawyer to submit a referral to the program. A prosecutor, judge, or health or social services worker can also make the referral. The program is offered in several courthouses across Quebec. After the referral, the prosecutor assesses the legal eligibility of the case, then a clinical assessment determines whether the person can benefit from the program. Participation is voluntary and requires the individual's commitment to an intervention plan."
+      },
+      "cavacAccess": {
+        "q": "Who can use CAVAC services?",
+        "a": "Anyone who is a victim of a criminal act, their loved ones, and witnesses of a crime can use CAVAC services, free of charge and confidentially. It is not necessary to have filed a police report to receive help. CAVAC services include listening and psychosocial support, information about rights and the judicial process, accompaniment through various procedures, and help with IVAC compensation claims. To contact CAVAC, call 1-866-532-2822 or visit the office in your judicial district."
+      },
+      "legalAidAccess": {
+        "q": "How do I get legal aid?",
+        "a": "To obtain legal aid, you must visit the legal aid office in your area with documents proving your identity and income. You can also call 1-800-842-2213 to make an appointment or get information. Eligibility is based on your income and family situation. Social assistance recipients are generally automatically eligible. In mental health matters, certain situations such as representation during an application for confinement in an institution (P-38) may qualify for legal aid regardless of income."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Do you have questions or need help finding a mental health resource in Quebec? See the information below to be directed to the right service. In an emergency, always call 911 first.",
+    "emergency": {
+      "title": "Emergencies",
+      "content": "In an emergency, call 911. For a mental health crisis or suicidal thoughts, call 1-866-APPELLE (1-866-277-3553) or 988. For immediate psychosocial support, call 811 and select the Info-Social option. These services are available 24 hours a day, 7 days a week, throughout Quebec."
+    },
+    "regions": {
+      "title": "Services by Region",
+      "content": "To find mental health services available in your area, contact your local CISSS or CIUSSS. Each institution has a mental health access point that can direct you to the appropriate services. You can find the contact information for your CISSS or CIUSSS by calling 811 or visiting the website of the Ministère de la Santé et des Services sociaux du Québec at www.msss.gouv.qc.ca."
+    },
+    "general": {
+      "title": "General Information",
+      "content": "For any general questions about mental health services in Quebec, call 811 (Info-Social). For questions about your mental health rights, contact the users' committee at your health facility or a mental health rights advocacy organization in your area. For legal aid services, call 1-800-842-2213. For CAVAC services, call 1-866-532-2822."
+    }
+  }
+}

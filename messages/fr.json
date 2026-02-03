@@ -1,0 +1,291 @@
+{
+  "emergency": {
+    "banner": "Si vous ou quelqu'un que vous connaissez êtes en danger immédiat, appelez le 911 ou rendez-vous à l'urgence la plus proche.",
+    "call911": "En cas d'urgence, composez le 911 immédiatement. Les services d'urgence sont disponibles 24 heures sur 24, 7 jours sur 7.",
+    "appelle": "Ligne de prévention du suicide et de détresse : 1-866-APPELLE (1-866-277-3553). Un intervenant qualifié est disponible en tout temps pour vous écouter et vous aider.",
+    "suicide": "Ligne de prévention du suicide : composez le 988. Ce service confidentiel est offert 24/7 partout au Québec et au Canada."
+  },
+  "nav": {
+    "home": "Accueil",
+    "pajsm": "PAJ-SM+",
+    "crisis": "Lignes de crise",
+    "services": "Services de santé",
+    "cavac": "CAVAC",
+    "legalAid": "Aide juridique",
+    "community": "Organismes communautaires",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "siteTitle": "Aide en santé mentale"
+  },
+  "footer": {
+    "emergencyTitle": "Numéros d'urgence",
+    "emergency": "En cas d'urgence, composez le 911. Pour une aide immédiate en santé mentale, appelez le 1-866-APPELLE (1-866-277-3553) ou le 988 pour la prévention du suicide.",
+    "disclaimer": "Ce site Web est une ressource informative et ne remplace pas un avis médical ou juridique professionnel. Les renseignements fournis visent à orienter les personnes vers les services appropriés au Québec. En cas de doute, consultez un professionnel de la santé ou un conseiller juridique.",
+    "copyright": "Aide en santé mentale Québec. Tous droits réservés. Ce site n'est affilié à aucun organisme gouvernemental."
+  },
+  "home": {
+    "heroTitle": "Vous n'êtes pas seul(e)",
+    "sectionTitle": "Ressources et services disponibles",
+    "heroSubtitle": "Des ressources gratuites et confidentielles sont disponibles pour vous accompagner dans votre parcours en santé mentale au Québec. Que vous ayez besoin d'aide pour vous-même ou pour un proche, nous sommes là pour vous guider vers les bons services.",
+    "cards": {
+      "pajsm": {
+        "title": "PAJ-SM+",
+        "description": "Le Programme d'accompagnement justice – santé mentale offre une alternative thérapeutique aux personnes judiciarisées vivant avec un trouble de santé mentale. Découvrez les étapes du programme, les critères d'admissibilité et comment y accéder."
+      },
+      "crisis": {
+        "title": "Lignes de crise",
+        "description": "Accédez rapidement aux numéros d'urgence et aux lignes d'écoute disponibles 24/7 au Québec. Que ce soit pour vous ou un proche, des intervenants qualifiés sont prêts à vous aider en tout temps."
+      },
+      "services": {
+        "title": "Services de santé mentale",
+        "description": "Explorez les services de santé mentale offerts dans le réseau public québécois, incluant les services de première ligne, les services spécialisés et les guichets d'accès en santé mentale des CISSS et CIUSSS."
+      },
+      "cavac": {
+        "title": "CAVAC",
+        "description": "Les Centres d'aide aux victimes d'actes criminels offrent des services gratuits et confidentiels aux personnes victimes d'un acte criminel, à leurs proches et aux témoins. Renseignez-vous sur l'accompagnement et l'indemnisation disponibles."
+      },
+      "legalAid": {
+        "title": "Aide juridique",
+        "description": "Informez-vous sur les services d'aide juridique en santé mentale au Québec, incluant les droits liés à la garde en établissement (P-38), le Tribunal administratif du Québec et les régimes de protection."
+      },
+      "community": {
+        "title": "Organismes communautaires",
+        "description": "Découvrez les organismes communautaires qui offrent du soutien, de l'entraide et de l'accompagnement aux personnes vivant avec un trouble de santé mentale et à leurs proches au Québec."
+      },
+      "faq": {
+        "title": "Foire aux questions",
+        "description": "Trouvez des réponses à vos questions les plus fréquentes sur les droits en santé mentale, les services disponibles, les démarches juridiques et les ressources d'aide au Québec."
+      }
+    }
+  },
+  "pajsm": {
+    "title": "Programme d'accompagnement justice – santé mentale (PAJ-SM+)",
+    "description": "Le PAJ-SM+ est un programme de justice thérapeutique qui vise à offrir une alternative au processus judiciaire traditionnel pour les personnes vivant avec un trouble de santé mentale qui se retrouvent devant les tribunaux. Ce programme novateur favorise la réhabilitation et le rétablissement plutôt que la judiciarisation.",
+    "whatIs": {
+      "title": "Qu'est-ce que le PAJ-SM+?",
+      "content": "Le Programme d'accompagnement justice – santé mentale (PAJ-SM+) est une approche de justice thérapeutique mise en place dans plusieurs palais de justice au Québec. Il permet aux personnes accusées d'une infraction criminelle et vivant avec un trouble de santé mentale de bénéficier d'un accompagnement clinique et judiciaire adapté. Le programme repose sur la collaboration entre les intervenants du système de justice et ceux du réseau de la santé et des services sociaux, afin de mieux répondre aux besoins particuliers de ces personnes et de réduire les risques de récidive."
+    },
+    "whoFor": {
+      "title": "À qui s'adresse le programme?",
+      "content": "Le PAJ-SM+ s'adresse aux personnes accusées d'une infraction criminelle qui vivent avec un trouble de santé mentale diagnostiqué ou suspecté. Les participants doivent être volontaires et disposés à s'engager dans un plan d'intervention clinique. Le programme vise tant les personnes déjà suivies en santé mentale que celles qui n'ont pas encore reçu de diagnostic formel mais qui présentent des signes de troubles de santé mentale."
+    },
+    "stages": {
+      "1": {
+        "title": "Référence",
+        "description": "La personne accusée est référée au programme par un avocat de la défense, un procureur aux poursuites criminelles et pénales, un juge ou un intervenant du milieu. La référence peut aussi provenir de la personne elle-même ou de ses proches. Un formulaire de référence est rempli et transmis à l'équipe du PAJ-SM+."
+      },
+      "2": {
+        "title": "Évaluation du procureur",
+        "description": "Le procureur aux poursuites criminelles et pénales évalue la demande de référence pour déterminer si le dossier est admissible sur le plan juridique. Il tient compte de la nature de l'infraction, des antécédents judiciaires de la personne et de l'intérêt public. Le procureur peut accepter ou refuser la référence à cette étape."
+      },
+      "3": {
+        "title": "Admissibilité clinique",
+        "description": "Un intervenant clinique du réseau de la santé et des services sociaux effectue une évaluation pour déterminer si la personne présente un trouble de santé mentale et si elle pourrait bénéficier du programme. Cette évaluation prend en compte l'état de santé mentale, la motivation au changement et les besoins de la personne en matière de services."
+      },
+      "4": {
+        "title": "Plan d'intervention",
+        "description": "Un plan d'intervention individualisé est élaboré en collaboration avec la personne participante, l'intervenant clinique et l'équipe du PAJ-SM+. Ce plan définit les objectifs thérapeutiques, les services requis (suivi psychiatrique, psychothérapie, hébergement, etc.) et les conditions à respecter pendant la durée du programme."
+      },
+      "5": {
+        "title": "Audiences",
+        "description": "Des audiences régulières sont tenues devant le tribunal pour faire le suivi de la progression de la personne dans le programme. Le juge, le procureur, l'avocat de la défense et l'intervenant clinique participent à ces audiences. La personne a l'occasion de faire état de ses progrès et de ses défis. Les audiences se tiennent dans un esprit de collaboration et d'encouragement."
+      },
+      "6": {
+        "title": "Issue",
+        "description": "Au terme du programme, plusieurs issues sont possibles selon la progression de la personne et la nature de l'infraction. Le procureur peut retirer les accusations, proposer une absolution, recommander une peine adaptée ou, dans certains cas, le processus judiciaire régulier reprend son cours. La réussite du programme est un facteur considéré favorablement par le tribunal."
+      }
+    },
+    "eligibility": {
+      "title": "Critères d'admissibilité",
+      "content": "Pour être admissible au PAJ-SM+, la personne doit être accusée d'une infraction criminelle relevant de la compétence du tribunal où le programme est offert. Elle doit présenter un trouble de santé mentale diagnostiqué ou suspecté, et accepter de participer volontairement au programme. La personne doit également consentir au partage d'informations entre les intervenants du programme.",
+      "types": "Les troubles de santé mentale pouvant donner accès au programme incluent, sans s'y limiter : les troubles psychotiques (schizophrénie, trouble schizoaffectif), les troubles de l'humeur (dépression majeure, trouble bipolaire), les troubles anxieux sévères, les troubles de la personnalité et les troubles concomitants de santé mentale et de dépendance."
+    },
+    "exclusions": {
+      "title": "Exclusions",
+      "content": "Certaines infractions peuvent exclure une personne du programme, notamment les infractions de nature sexuelle, les infractions graves contre la personne (comme les tentatives de meurtre) et les infractions liées au crime organisé. Chaque cas est évalué individuellement par le procureur. De plus, une personne qui refuse de participer volontairement ou qui ne reconnaît pas sa responsabilité dans les faits reprochés ne pourra pas être admise au programme."
+    },
+    "access": {
+      "title": "Comment accéder au PAJ-SM+?",
+      "content": "Pour accéder au programme, vous pouvez en parler à votre avocat(e) qui pourra faire une demande de référence. Vous pouvez aussi demander à un intervenant du milieu de la santé ou des services sociaux de vous référer. Le programme est actuellement offert dans plusieurs palais de justice au Québec, dont Montréal, Québec et d'autres districts judiciaires. Contactez le palais de justice de votre région pour connaître la disponibilité du programme."
+    }
+  },
+  "crisis": {
+    "title": "Lignes de crise et d'écoute",
+    "description": "Si vous vivez une situation de crise ou si vous avez besoin de parler à quelqu'un, les ressources suivantes sont disponibles pour vous aider. Tous ces services sont confidentiels et la plupart sont offerts 24 heures sur 24, 7 jours sur 7. N'hésitez pas à appeler : demander de l'aide est un signe de courage.",
+    "contacts": {
+      "911": {
+        "name": "911",
+        "description": "En cas de danger immédiat pour votre vie ou celle d'autrui, composez le 911. Les services d'urgence peuvent dépêcher une ambulance, les policiers ou les pompiers selon la situation. Si une personne est en crise psychotique ou présente un danger pour elle-même ou pour autrui, le 911 est le premier numéro à composer.",
+        "phone": "911"
+      },
+      "infoSocial": {
+        "name": "Info-Social",
+        "description": "En composant le 811 et en choisissant l'option Info-Social, vous êtes mis en contact avec un travailleur social ou un intervenant psychosocial du réseau de la santé. Ce service est disponible 24/7 partout au Québec. L'intervenant peut évaluer votre situation, vous offrir du soutien immédiat et vous orienter vers les ressources appropriées de votre région.",
+        "phone": "811"
+      },
+      "appelle": {
+        "name": "1-866-APPELLE",
+        "description": "La ligne 1-866-APPELLE (1-866-277-3553) est le service de prévention du suicide et de crise du Québec. Des intervenants formés en intervention de crise sont disponibles 24/7 pour toute personne en détresse, ayant des idées suicidaires ou inquiète pour un proche. Le service est gratuit, confidentiel et offert en français et en anglais.",
+        "phone": "1-866-277-3553"
+      },
+      "suicide": {
+        "name": "988",
+        "description": "Le 988 est la Ligne de prévention du suicide et de soutien en cas de crise émotionnelle. En composant ou en textant le 988, vous êtes mis en contact avec un intervenant formé qui peut vous aider. Ce service pancanadien est disponible 24/7, en français et en anglais. Il est destiné à toute personne en crise suicidaire ou en détresse émotionnelle.",
+        "phone": "988"
+      },
+      "telAide": {
+        "name": "Tel-Aide",
+        "description": "Tel-Aide est un service d'écoute téléphonique confidentiel et gratuit offert dans la grande région de Montréal. Des bénévoles formés sont disponibles pour écouter sans jugement toute personne vivant de la solitude, de l'anxiété, de la détresse ou ayant simplement besoin de parler. Le service est offert 24 heures sur 24.",
+        "phone": "514-935-1101"
+      },
+      "telJeunes": {
+        "name": "Tel-Jeunes",
+        "description": "Tel-Jeunes est un service d'aide professionnelle gratuit et confidentiel destiné aux jeunes de 5 à 20 ans. Des intervenants qualifiés sont disponibles 24/7 par téléphone, texte ou clavardage. Le service est offert pour toute situation difficile : anxiété, relations, intimidation, santé mentale, sexualité, et plus encore.",
+        "phone": "1-800-263-2266"
+      }
+    }
+  },
+  "services": {
+    "title": "Services de santé mentale au Québec",
+    "description": "Le réseau public de santé et de services sociaux du Québec offre une gamme de services en santé mentale, allant de la première ligne aux services spécialisés. Ces services sont accessibles à toute personne détentrice d'une carte d'assurance maladie du Québec. Voici un aperçu des principaux services disponibles.",
+    "cisss": {
+      "title": "CISSS et CIUSSS",
+      "content": "Les Centres intégrés de santé et de services sociaux (CISSS) et les Centres intégrés universitaires de santé et de services sociaux (CIUSSS) sont les principaux fournisseurs de services de santé mentale dans le réseau public québécois. Chaque région administrative du Québec est desservie par un CISSS ou un CIUSSS. Ces établissements coordonnent l'ensemble des services de santé et de services sociaux de leur territoire, incluant les services de santé mentale de première ligne et spécialisés."
+    },
+    "firstLine": {
+      "title": "Services de première ligne",
+      "content": "Les services de première ligne en santé mentale comprennent l'évaluation, le suivi psychosocial, la psychothérapie et le soutien offerts par les CLSC (Centres locaux de services communautaires) de votre territoire. Vous pouvez consulter votre médecin de famille ou vous présenter directement à votre CLSC pour accéder à ces services. Les intervenants de première ligne peuvent aussi vous orienter vers des services plus spécialisés si nécessaire."
+    },
+    "specialized": {
+      "title": "Services spécialisés",
+      "content": "Les services spécialisés en santé mentale sont offerts par les cliniques externes de psychiatrie des hôpitaux, les équipes de suivi intensif dans le milieu (SIM) et les équipes de soutien d'intensité variable (SIV). Ces services s'adressent aux personnes vivant avec des troubles de santé mentale graves ou complexes qui nécessitent un suivi psychiatrique régulier, une médication spécialisée ou un accompagnement intensif dans leur milieu de vie."
+    },
+    "access": {
+      "title": "Guichet d'accès en santé mentale",
+      "content": "Chaque CISSS et CIUSSS dispose d'un guichet d'accès en santé mentale (GASM) qui sert de porte d'entrée vers les services de santé mentale du territoire. Pour y accéder, vous pouvez obtenir une référence de votre médecin de famille, d'un intervenant d'un CLSC ou d'un professionnel de la santé. Le guichet d'accès évalue votre demande et vous oriente vers le niveau de service approprié selon vos besoins. Les délais d'attente varient selon les régions et la nature des besoins."
+    }
+  },
+  "cavac": {
+    "title": "CAVAC – Centre d'aide aux victimes d'actes criminels",
+    "description": "Les Centres d'aide aux victimes d'actes criminels (CAVAC) offrent des services de première ligne gratuits et confidentiels à toute personne victime d'un acte criminel, à ses proches et aux témoins, que l'acte ait été dénoncé ou non à la police. Les CAVAC sont présents dans toutes les régions du Québec.",
+    "whatIs": {
+      "title": "Qu'est-ce que le CAVAC?",
+      "content": "Le CAVAC est un organisme communautaire à but non lucratif qui offre des services de première ligne aux personnes victimes d'actes criminels. Créés en vertu de la Loi sur l'aide aux victimes d'actes criminels, les CAVAC sont présents dans chaque district judiciaire du Québec. Les intervenants du CAVAC sont des professionnels formés en intervention psychosociale et en victimologie qui vous accompagnent dans vos démarches et vous offrent un soutien adapté à votre situation."
+    },
+    "whoFor": {
+      "title": "Qui peut utiliser les services du CAVAC?",
+      "content": "Les services du CAVAC sont accessibles à toute personne victime d'un acte criminel (agression, vol, violence conjugale, fraude, menaces, etc.), à ses proches et aux témoins d'un crime. Il n'est pas nécessaire d'avoir porté plainte à la police pour recevoir de l'aide. Les services sont offerts gratuitement, peu importe l'âge, le sexe, l'orientation sexuelle, l'origine ou le statut de la personne."
+    },
+    "servicesOffered": {
+      "title": "Services offerts",
+      "content": "Le CAVAC offre un éventail de services comprenant : l'accueil et l'écoute, l'information sur les droits des victimes et le processus judiciaire, l'accompagnement dans les démarches policières et judiciaires, le soutien psychosocial et l'intervention post-traumatique, l'orientation vers les ressources spécialisées, et l'assistance technique pour les demandes d'indemnisation à l'IVAC. Les services sont disponibles en personne, par téléphone et, dans certains cas, par visioconférence."
+    },
+    "ivac": {
+      "title": "IVAC – Indemnisation des victimes d'actes criminels",
+      "content": "L'Indemnisation des victimes d'actes criminels (IVAC) est un programme gouvernemental qui offre une compensation financière aux personnes victimes d'un crime commis au Québec. L'IVAC peut couvrir les frais de soins de santé non couverts par la RAMQ, les pertes de revenus, les frais de réadaptation et d'autres dépenses liées aux conséquences du crime. Le CAVAC peut vous aider à remplir votre demande d'indemnisation et vous accompagner tout au long du processus."
+    },
+    "contact": {
+      "title": "Contacter le CAVAC",
+      "content": "Pour joindre le CAVAC de votre région, composez la ligne provinciale au 1-866-532-2822. Vous pouvez aussi vous rendre directement au bureau du CAVAC de votre district judiciaire, habituellement situé au palais de justice. Les services sont offerts du lundi au vendredi, et certains bureaux offrent des heures prolongées. Aucune prise de rendez-vous n'est nécessaire pour un premier contact."
+    }
+  },
+  "legalAid": {
+    "title": "Aide juridique et droits en santé mentale",
+    "description": "Au Québec, les personnes vivant avec un trouble de santé mentale disposent de droits fondamentaux protégés par la loi. Plusieurs ressources juridiques sont disponibles pour vous aider à comprendre et à exercer ces droits, que ce soit en matière de garde en établissement, de consentement aux soins ou de régimes de protection.",
+    "aideJuridique": {
+      "title": "Commission des services juridiques (Aide juridique)",
+      "content": "L'aide juridique est un service public qui permet aux personnes à faible revenu d'obtenir gratuitement ou à faible coût les services d'un avocat. En matière de santé mentale, l'aide juridique couvre notamment la représentation devant le Tribunal administratif du Québec, les requêtes pour garde en établissement et autorisation de soins, ainsi que les demandes relatives aux régimes de protection. Pour vérifier votre admissibilité, contactez le bureau d'aide juridique de votre région ou composez le 1-800-842-2213."
+    },
+    "eligibility": {
+      "title": "Admissibilité à l'aide juridique",
+      "content": "L'admissibilité à l'aide juridique est déterminée en fonction de vos revenus et de votre situation familiale. Les personnes qui reçoivent des prestations d'aide sociale ou de solidarité sociale sont généralement admissibles automatiquement. Pour les autres, un barème de revenus est appliqué. En matière de santé mentale, certains services sont couverts indépendamment du revenu, notamment la représentation lors d'une requête pour garde en établissement en vertu de la Loi P-38."
+    },
+    "p38": {
+      "title": "Loi P-38 – Garde en établissement",
+      "content": "La Loi sur la protection des personnes dont l'état mental présente un danger pour elles-mêmes ou pour autrui (communément appelée « Loi P-38 ») encadre les situations où une personne peut être gardée dans un établissement de santé contre son gré. Cette loi prévoit trois types de garde : la garde préventive (jusqu'à 72 heures, sans autorisation du tribunal), la garde provisoire (autorisée par le tribunal pour permettre une évaluation psychiatrique) et la garde en établissement (ordonnée par le tribunal à la suite de deux examens psychiatriques concluant à la dangerosité). La personne gardée a le droit d'être informée de ses droits, de communiquer avec ses proches et de consulter un avocat."
+    },
+    "taq": {
+      "title": "Tribunal administratif du Québec (TAQ)",
+      "content": "Le Tribunal administratif du Québec (TAQ) est compétent pour entendre les contestations de décisions en matière de santé mentale, notamment les décisions de la Commission d'examen des troubles mentaux du Québec concernant les personnes déclarées non criminellement responsables pour cause de troubles mentaux ou inaptes à subir leur procès. Le TAQ peut réviser les conditions imposées et rendre des décisions concernant la libération de la personne. Vous avez le droit d'être représenté par un avocat devant le TAQ."
+    },
+    "familyRights": {
+      "title": "Droits des familles et des proches",
+      "content": "Les proches d'une personne vivant avec un trouble de santé mentale ont également des droits et des recours. Un proche peut demander une évaluation psychiatrique en vertu de la Loi P-38 s'il croit que la personne présente un danger pour elle-même ou pour autrui. Les proches peuvent aussi participer au processus de soins avec le consentement de la personne, demander de l'information sur les ressources disponibles et faire appel aux organismes de défense des droits pour obtenir du soutien dans leurs démarches."
+    },
+    "guardianship": {
+      "title": "Régimes de protection",
+      "content": "Lorsqu'une personne majeure est inapte à prendre soin d'elle-même ou à administrer ses biens en raison d'un trouble de santé mentale, un régime de protection peut être mis en place. Les trois régimes de protection prévus par la loi sont : le conseiller au majeur (pour une inaptitude partielle ou temporaire), la tutelle au majeur (pour une inaptitude partielle ou totale) et la curatelle au majeur (pour une inaptitude totale et permanente). L'ouverture d'un régime de protection nécessite une évaluation médicale et psychosociale, et doit être autorisée par le tribunal."
+    }
+  },
+  "community": {
+    "title": "Organismes communautaires en santé mentale",
+    "description": "De nombreux organismes communautaires au Québec offrent du soutien, de l'entraide et de l'accompagnement aux personnes vivant avec un trouble de santé mentale et à leurs proches. Ces organismes complètent les services du réseau public et sont souvent accessibles sans liste d'attente. Voici quelques-uns des principaux organismes provinciaux.",
+    "organizations": {
+      "acsm": {
+        "name": "ACSM – Association canadienne pour la santé mentale",
+        "description": "L'Association canadienne pour la santé mentale (ACSM) est un organisme présent dans plusieurs régions du Québec qui offre des services de soutien, d'information et de sensibilisation en santé mentale. Les filiales québécoises de l'ACSM proposent notamment des groupes d'entraide, des ateliers de rétablissement, de l'hébergement communautaire et des programmes de soutien à l'emploi pour les personnes vivant avec un trouble de santé mentale.",
+        "website": "https://acsm.ca"
+      },
+      "ffapamm": {
+        "name": "FFAPAMM – Fédération des familles et amis de la personne atteinte de maladie mentale",
+        "description": "La Fédération des familles et amis de la personne atteinte de maladie mentale (FFAPAMM) regroupe des associations de partout au Québec qui offrent du soutien aux membres de l'entourage d'une personne vivant avec un trouble de santé mentale. Les services incluent des groupes d'entraide pour les familles, de l'information sur les troubles de santé mentale, de l'accompagnement individuel et des ateliers de formation sur la communication et la gestion du quotidien.",
+        "website": "https://www.ffapamm.com"
+      },
+      "alpabem": {
+        "name": "ALPABEM – Association lavalloise des parents et amis pour le bien-être mental",
+        "description": "ALPABEM est un organisme communautaire qui offre des services de soutien aux proches de personnes vivant avec un trouble de santé mentale dans la région de Laval et des environs. L'organisme propose des groupes d'entraide, de l'écoute téléphonique, des rencontres individuelles et des formations pour aider les familles à mieux comprendre la maladie mentale et à prendre soin d'elles-mêmes tout en accompagnant leur proche.",
+        "website": "https://alpabem.qc.ca"
+      },
+      "peerSupport": {
+        "name": "Pairs aidants et groupes d'entraide",
+        "description": "Les pairs aidants sont des personnes ayant elles-mêmes vécu avec un trouble de santé mentale et qui ont suivi une formation spécialisée pour accompagner d'autres personnes dans leur rétablissement. Plusieurs organismes communautaires au Québec offrent des services de pairs aidants et des groupes d'entraide où les participants partagent leurs expériences dans un cadre sécuritaire et bienveillant. Renseignez-vous auprès de votre CISSS ou CIUSSS ou de l'ACSM de votre région."
+      }
+    }
+  },
+  "faq": {
+    "title": "Foire aux questions",
+    "description": "Retrouvez ici les réponses aux questions les plus fréquemment posées sur les services de santé mentale, les droits juridiques et les ressources disponibles au Québec. Si vous ne trouvez pas la réponse à votre question, n'hésitez pas à communiquer avec les ressources listées sur ce site.",
+    "questions": {
+      "crisis": {
+        "q": "Mon proche est en crise, que faire?",
+        "a": "Si votre proche présente un danger immédiat pour lui-même ou pour autrui, composez le 911. Si la situation n'est pas une urgence immédiate mais que vous êtes préoccupé(e), appelez Info-Social au 811 pour parler avec un intervenant psychosocial qui évaluera la situation et vous orientera. Vous pouvez aussi appeler la ligne 1-866-APPELLE (1-866-277-3553) pour obtenir du soutien en situation de crise. Si vous croyez qu'une évaluation psychiatrique est nécessaire, vous pouvez accompagner votre proche à l'urgence d'un hôpital ou, en dernier recours, demander une ordonnance de garde provisoire au tribunal en vertu de la Loi P-38."
+      },
+      "p38": {
+        "q": "Qu'est-ce que la loi P-38?",
+        "a": "La Loi P-38, officiellement la Loi sur la protection des personnes dont l'état mental présente un danger pour elles-mêmes ou pour autrui, permet de garder une personne dans un établissement de santé contre son gré lorsqu'elle présente un danger en raison de son état mental. Elle prévoit trois types de garde : la garde préventive (sans tribunal, maximum 72 heures), la garde provisoire (ordonnée par le tribunal pour permettre une évaluation psychiatrique) et la garde en établissement (ordonnée par le tribunal après deux examens psychiatriques concluant au danger). La personne gardée conserve ses droits fondamentaux, incluant le droit à un avocat, le droit de communiquer avec ses proches et le droit de contester la garde devant le tribunal."
+      },
+      "forceTraitement": {
+        "q": "Puis-je forcer un traitement?",
+        "a": "Au Québec, le consentement libre et éclairé est un principe fondamental en matière de soins de santé. Une personne adulte et apte à consentir a le droit de refuser tout traitement, même si ce refus peut paraître déraisonnable. Toutefois, si un tribunal juge qu'une personne est inapte à consentir aux soins et que ceux-ci sont nécessaires, il peut autoriser le traitement malgré le refus du patient. Cette autorisation judiciaire de soins est distincte de la garde en établissement : une personne peut être gardée sans être traitée de force, et vice versa. Pour obtenir une autorisation de soins, l'établissement de santé doit déposer une requête au tribunal."
+      },
+      "pajsm": {
+        "q": "Comment accéder au PAJ-SM+?",
+        "a": "Pour accéder au Programme d'accompagnement justice – santé mentale (PAJ-SM+), la démarche habituelle est de demander à votre avocat(e) de faire une référence au programme. Un procureur, un juge ou un intervenant du milieu de la santé ou des services sociaux peut également faire la référence. Le programme est offert dans plusieurs palais de justice au Québec. Après la référence, le procureur évalue l'admissibilité juridique du dossier, puis une évaluation clinique détermine si la personne peut bénéficier du programme. La participation est volontaire et requiert l'engagement de la personne dans un plan d'intervention."
+      },
+      "cavacAccess": {
+        "q": "Qui peut utiliser les services du CAVAC?",
+        "a": "Toute personne victime d'un acte criminel, ses proches et les témoins d'un crime peuvent utiliser les services du CAVAC, gratuitement et confidentiellement. Il n'est pas nécessaire d'avoir porté plainte à la police pour obtenir de l'aide. Les services du CAVAC comprennent l'écoute et le soutien psychosocial, l'information sur les droits et le processus judiciaire, l'accompagnement dans les démarches et l'aide pour les demandes d'indemnisation à l'IVAC. Pour contacter le CAVAC, appelez le 1-866-532-2822 ou présentez-vous au bureau de votre district judiciaire."
+      },
+      "legalAidAccess": {
+        "q": "Comment obtenir l'aide juridique?",
+        "a": "Pour obtenir l'aide juridique, vous devez vous présenter au bureau d'aide juridique de votre région avec les documents prouvant votre identité et vos revenus. Vous pouvez aussi appeler le 1-800-842-2213 pour prendre rendez-vous ou obtenir de l'information. L'admissibilité est basée sur vos revenus et votre situation familiale. Les prestataires d'aide sociale sont généralement admissibles automatiquement. En matière de santé mentale, certaines situations comme la représentation lors d'une requête pour garde en établissement (P-38) peuvent donner droit à l'aide juridique indépendamment du revenu."
+      }
+    }
+  },
+  "contact": {
+    "title": "Nous contacter",
+    "description": "Vous avez des questions ou besoin d'aide pour trouver une ressource en santé mentale au Québec? Consultez les informations ci-dessous pour être dirigé(e) vers le bon service. En cas d'urgence, composez toujours le 911 en premier.",
+    "emergency": {
+      "title": "Urgences",
+      "content": "En cas d'urgence, composez le 911. Pour une crise de santé mentale ou des idées suicidaires, appelez le 1-866-APPELLE (1-866-277-3553) ou le 988. Pour un soutien psychosocial immédiat, composez le 811 et choisissez l'option Info-Social. Ces services sont disponibles 24 heures sur 24, 7 jours sur 7, partout au Québec."
+    },
+    "regions": {
+      "title": "Services par région",
+      "content": "Pour trouver les services de santé mentale disponibles dans votre région, contactez votre CISSS ou CIUSSS local. Chaque établissement dispose d'un guichet d'accès en santé mentale qui peut vous orienter vers les services appropriés. Vous pouvez trouver les coordonnées de votre CISSS ou CIUSSS en appelant le 811 ou en visitant le site du ministère de la Santé et des Services sociaux du Québec au www.msss.gouv.qc.ca."
+    },
+    "general": {
+      "title": "Information générale",
+      "content": "Pour toute question générale sur les services de santé mentale au Québec, composez le 811 (Info-Social). Pour des questions relatives à vos droits en santé mentale, contactez le comité des usagers de votre établissement de santé ou un organisme de défense des droits en santé mentale de votre région. Pour les services d'aide juridique, appelez le 1-800-842-2213. Pour les services du CAVAC, appelez le 1-866-532-2822."
+    }
+  }
+}
